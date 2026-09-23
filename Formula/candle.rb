@@ -2,36 +2,33 @@
 class Candle < Formula
   desc "Process manager for local development, worktrees, and AI agents"
   homepage "https://github.com/facetlayer/candle"
-  version "0.14.0"
+  version "0.15.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/facetlayer/candle/releases/download/v0.14.0/candle-v0.14.0-aarch64-apple-darwin.tar.gz"
-      sha256 "37029926f3e5d9dc0915e1a9540e97a7aac46286099fd55c6a1adc18aac9aeab"
+      url "https://github.com/facetlayer/candle/releases/download/v0.15.0/candle-v0.15.0-aarch64-apple-darwin.tar.gz"
+      sha256 "14ad42ded4179a0a5a0dfa9a897fcc6e5b13dc6b5a51c5cef2dbd68a9c557f8f"
     end
     on_intel do
-      url "https://github.com/facetlayer/candle/releases/download/v0.14.0/candle-v0.14.0-x86_64-apple-darwin.tar.gz"
-      sha256 "e0baebc226b254fedd9d91a5ff19cf8ac540f7636a560be1105b0e411fe19243"
+      url "https://github.com/facetlayer/candle/releases/download/v0.15.0/candle-v0.15.0-x86_64-apple-darwin.tar.gz"
+      sha256 "1d0790a0c4d95baadd5fc132705b7af35e6bd135013b9b50e88d2d06290b1a1e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/facetlayer/candle/releases/download/v0.14.0/candle-v0.14.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7d736095b3e1900155f702f7e1c65d392dc2b5f1d95e5f3bacdbc4fa6cd45761"
+      url "https://github.com/facetlayer/candle/releases/download/v0.15.0/candle-v0.15.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e3b2e1ac3183c9ee1997b2cc921f2b50ba40296ef6eb4b83e82b13d73b77c565"
     end
     on_intel do
-      url "https://github.com/facetlayer/candle/releases/download/v0.14.0/candle-v0.14.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2c18f0faf43b8db7ac84c182e7ff0d456c1819b7cbb0cf5caabc07f890c379c5"
+      url "https://github.com/facetlayer/candle/releases/download/v0.15.0/candle-v0.15.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "81656f91befa7f196aeba87617f8a4122b81c47f54de11a467f4ab30cd1b3a35"
     end
   end
 
   def install
-    # Both binaries must land in the same directory: candle resolves
-    # log-collector as a sibling of its own executable.
     bin.install "candle"
-    bin.install "log-collector"
   end
 
   test do
