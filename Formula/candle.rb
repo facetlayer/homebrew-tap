@@ -2,28 +2,28 @@
 class Candle < Formula
   desc "Process manager for local development, worktrees, and AI agents"
   homepage "https://github.com/facetlayer/candle"
-  version "0.15.0"
+  version "1.0.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/facetlayer/candle/releases/download/v0.15.0/candle-v0.15.0-aarch64-apple-darwin.tar.gz"
-      sha256 "14ad42ded4179a0a5a0dfa9a897fcc6e5b13dc6b5a51c5cef2dbd68a9c557f8f"
+      url "https://github.com/facetlayer/candle/releases/download/v1.0.0/candle-v1.0.0-aarch64-apple-darwin.tar.gz"
+      sha256 "554437bbad79f796dfc5a8093c5310b45422474f378e4052aaa6e0541fb3d2c3"
     end
     on_intel do
-      url "https://github.com/facetlayer/candle/releases/download/v0.15.0/candle-v0.15.0-x86_64-apple-darwin.tar.gz"
-      sha256 "1d0790a0c4d95baadd5fc132705b7af35e6bd135013b9b50e88d2d06290b1a1e"
+      url "https://github.com/facetlayer/candle/releases/download/v1.0.0/candle-v1.0.0-x86_64-apple-darwin.tar.gz"
+      sha256 "08b2055dfdf3b8fdd9706dbd92f97eb89c85bfe496ff7a681ec226af47211787"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/facetlayer/candle/releases/download/v0.15.0/candle-v0.15.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e3b2e1ac3183c9ee1997b2cc921f2b50ba40296ef6eb4b83e82b13d73b77c565"
+      url "https://github.com/facetlayer/candle/releases/download/v1.0.0/candle-v1.0.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1a0155031103c8a633c964c9638675b17678b65a0dabbc24db052db17c5aed46"
     end
     on_intel do
-      url "https://github.com/facetlayer/candle/releases/download/v0.15.0/candle-v0.15.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "81656f91befa7f196aeba87617f8a4122b81c47f54de11a467f4ab30cd1b3a35"
+      url "https://github.com/facetlayer/candle/releases/download/v1.0.0/candle-v1.0.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1aa2ba8be7cd5250e5109210db4983035038f951bd75ab4abbe809eee322303b"
     end
   end
 
